@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtualenv
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Database
+instance/*.db
+todo.db
+*.sqlite3
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
